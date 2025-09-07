@@ -44,7 +44,7 @@ public class OrangeHRMTestCases extends Basetest {
 		login.Enterpassword(password);
 
 		login.Clickonlogin();
-		Thread.sleep(3000);
+		Thread.sleep(2000);
 
 
 		Thread.sleep(2000);
